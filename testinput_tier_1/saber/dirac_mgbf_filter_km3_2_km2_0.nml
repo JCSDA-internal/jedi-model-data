@@ -3,7 +3,7 @@
   mg_weig1=1.0,mg_weig2=1.0,mg_weig3=1.0,mg_weig4=1.0,
   hx=6,hy=6,hz=12,p=2,
   mgbf_line=.true., mgbf_proc=25,
-  lm_a=65,lm=65,km2=1,km3=0,
+  lm_a=65,lm=65,km2=0,km3=2,
   coef_normalization_const=1.0,
   nxPE=2,nyPE=2,im_filt=24,jm_filt=24,
   nm0 = 48,
