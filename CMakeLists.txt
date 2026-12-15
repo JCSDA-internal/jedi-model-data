@@ -6,7 +6,7 @@
 cmake_minimum_required(VERSION 3.12)
 project(
   jedi-model-data
-  VERSION 1.0.0
+  VERSION 1.1.0
   DESCRIPTION "Test Files for JEDI Repos that define classes for Model Space (e.g., Vader, Saber)"
 )
 
