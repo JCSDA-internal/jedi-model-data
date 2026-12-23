@@ -1,0 +1,10 @@
+! Two MGBF variable groups (VDL) of one scale, in localization mode: group 1 holds variable 1
+! (air_horizontal_streamfunction), group 2 variable 2 (air_horizontal_velocity_potential).
+! The groups use different filters (mg_ampl02, im_filt/jm_filt) and are coupled by 0.5.
+&PARAMETERS_MGBF_INIT
+  nscale=1, nvargrp=2,
+  readin_mgbf_nml_group='testdata/dirac_mgbf_vdl_grp1.nml','testdata/dirac_mgbf_vdl_grp2.nml',
+  readin_multigrp_cor=1.0,0.5,0.5,1.0,
+  readin_iscalegroup=1,
+  readin_ivargroup=1,2,
+/

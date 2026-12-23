@@ -14,4 +14,5 @@
   l_for_localization=.true.,
   ldelta=.false.,
   l_mgbf_sqrt_form=.true.,
+  im_ctl=24,jm_ctl=24,
 /

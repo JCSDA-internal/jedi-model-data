@@ -1,0 +1,9 @@
+! As dirac_mgbf_vdl_init.nml, with per-generation normalization (l_gen_norm) in both groups;
+! group 2 has two generations (gm_max=2). l_mirror_bnd=.false.
+&PARAMETERS_MGBF_INIT
+  nscale=1, nvargrp=2,
+  readin_mgbf_nml_group='testdata/dirac_mgbf_gn_grp1_mf.nml','testdata/dirac_mgbf_gn_grp2_mf.nml',
+  readin_multigrp_cor=1.0,0.5,0.5,1.0,
+  readin_iscalegroup=1,
+  readin_ivargroup=1,2,
+/
