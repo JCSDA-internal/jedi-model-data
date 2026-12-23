@@ -1,0 +1,18 @@
+! Square-root form, two generations on a 12x12 generation-1 grid per task, driven from a 24x24 control grid (R)
+&PARAMETERS_MGBETA
+  mg_ampl01=5.0,mg_ampl02=1.76777,mg_ampl03=2.0,
+  mg_weig1=1.0,mg_weig2=1.0,mg_weig3=1.0,mg_weig4=1.0,
+  hx=6,hy=6,hz=12,p=2,
+  mgbf_line=.true., mgbf_proc=25,
+  lm_a=65,lm=32,km2=0,km3=1,
+  coef_normalization_const=1.0,
+  nxPE=2,nyPE=2,im_filt=12,jm_filt=12,
+  nm0 = 48,
+  mm0 = 48,
+  l_vertical_filter=.true.,
+  gm_max=2,
+  l_for_localization=.true.,
+  ldelta=.false.,
+  l_mgbf_sqrt_form=.true.,
+  im_ctl=24,jm_ctl=24,
+/
