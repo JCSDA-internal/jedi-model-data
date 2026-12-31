@@ -1,0 +1,8 @@
+! Calibration block of the per-point normalization: the variable groups of dirac_mgbf_gn_init_mf.nml
+! with the vertical filter and localization mode off, so the groups are not coupled.
+&PARAMETERS_MGBF_INIT
+  nscale=1, nvargrp=2,
+  readin_mgbf_nml_group='testdata/dirac_mgbf_gn_grp1_mf_calibration.nml','testdata/dirac_mgbf_gn_grp2_mf_calibration.nml',
+  readin_iscalegroup=1,
+  readin_ivargroup=1,2,
+/

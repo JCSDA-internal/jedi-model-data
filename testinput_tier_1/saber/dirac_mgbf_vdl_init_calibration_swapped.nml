@@ -1,0 +1,8 @@
+! As dirac_mgbf_vdl_init_calibration.nml with the filters of the two groups swapped: a wrong
+! calibration, which the per-point normalization must refuse.
+&PARAMETERS_MGBF_INIT
+  nscale=1, nvargrp=2,
+  readin_mgbf_nml_group='testdata/dirac_mgbf_vdl_grp2_calibration.nml','testdata/dirac_mgbf_vdl_grp1_calibration.nml',
+  readin_iscalegroup=1,
+  readin_ivargroup=1,2,
+/
